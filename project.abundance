@@ -4587,8 +4587,8 @@
     },
     {
       "atomType": "Rectangle",
-      "x": 0.1862,
-      "y": 0.6543,
+      "x": 0.1758,
+      "y": 0.5829,
       "uniqueID": "id-52254",
       "ioValues": [
         {
@@ -4600,9 +4600,73 @@
           "ioValue": 2
         }
       ]
+    },
+    {
+      "atomType": "Rectangle",
+      "x": 0.2135,
+      "y": 0.8343,
+      "uniqueID": "id-52258",
+      "ioValues": [
+        {
+          "name": "x length",
+          "ioValue": 1
+        },
+        {
+          "name": "y length",
+          "ioValue": 1
+        }
+      ]
+    },
+    {
+      "atomType": "Move",
+      "x": 0.3346,
+      "y": 0.7257,
+      "uniqueID": "id-52262",
+      "ioValues": [
+        {
+          "name": "geometry",
+          "ioValue": "__GEOMETRY_INPUT__"
+        },
+        {
+          "name": "xDist",
+          "ioValue": 2
+        },
+        {
+          "name": "yDist",
+          "ioValue": 0
+        },
+        {
+          "name": "zDist",
+          "ioValue": 0
+        }
+      ]
+    },
+    {
+      "atomType": "Fusion",
+      "x": 0.4883,
+      "y": 0.6114,
+      "uniqueID": "id-52268",
+      "ioValues": [
+        {
+          "name": "Shape 1",
+          "ioValue": "__GEOMETRY_INPUT__"
+        }
+      ],
+      "unionType": "Fusion"
     }
   ],
-  "allConnectors": [],
+  "allConnectors": [
+    {
+      "ap2Name": "Shape 1",
+      "ap1ID": "id-52254",
+      "ap2ID": "id-52268"
+    },
+    {
+      "ap2Name": "geometry",
+      "ap1ID": "id-52258",
+      "ap2ID": "id-52262"
+    }
+  ],
   "unitsKey": "Inches",
   "fileTypeVersion": 1,
   "filetypeVersion": 1
