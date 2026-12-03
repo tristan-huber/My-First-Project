@@ -3552,11 +3552,13 @@
         },
         {
           "name": "Speed",
-          "ioValue": 1800
+          "ioValue": 2400,
+          "currentEquation": "2400"
         },
         {
           "name": "Cut Through",
-          "ioValue": 0
+          "ioValue": 0,
+          "currentEquation": "0"
         },
         {
           "name": "Part Name",
