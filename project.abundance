@@ -2784,8 +2784,7 @@
         },
         {
           "name": "z-axis degrees",
-          "ioValue": 90,
-          "currentEquation": "90"
+          "ioValue": 90
         }
       ]
     },
@@ -2810,8 +2809,7 @@
         },
         {
           "name": "distY",
-          "ioValue": 0,
-          "currentEquation": "0"
+          "ioValue": 0
         },
         {
           "name": "distZ",
@@ -3175,8 +3173,7 @@
         },
         {
           "name": "distY",
-          "ioValue": 16,
-          "currentEquation": "16"
+          "ioValue": 16
         },
         {
           "name": "distZ",
@@ -3531,8 +3528,7 @@
         },
         {
           "name": "height",
-          "ioValue": 0.01,
-          "currentEquation": "0.01"
+          "ioValue": 0.01
         }
       ]
     },
@@ -3556,8 +3552,7 @@
         },
         {
           "name": "Speed",
-          "ioValue": 1200,
-          "currentEquation": "1200"
+          "ioValue": 1800
         },
         {
           "name": "Cut Through",
@@ -4918,8 +4913,7 @@
         },
         {
           "name": "xDist",
-          "ioValue": -2.05,
-          "currentEquation": "-2.05"
+          "ioValue": -2.05
         },
         {
           "name": "yDist",
@@ -5312,8 +5306,7 @@
         },
         {
           "name": "zDist",
-          "ioValue": 0,
-          "currentEquation": "0"
+          "ioValue": 0
         }
       ]
     },
