@@ -3528,7 +3528,8 @@
         },
         {
           "name": "height",
-          "ioValue": 0.01
+          "ioValue": 0.01,
+          "currentEquation": "0.01"
         }
       ]
     },
